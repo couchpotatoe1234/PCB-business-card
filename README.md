@@ -1,9 +1,9 @@
 # PCB-business-card
 simple pcb business card with NFC, representing some of the things I like and am good at, it will link to my Github. Designed in Kicad.
+![App Screenshot](images/pcb)  
+![App Screenshot](images/schematic)  
 
-
-
-#BOM  
+# BOM  
 | Item                    | Price      | Quantity       |
 |-------------------------|------------|----------------|
 | 220uF Capacitor         | $0.0156    | 2              |
